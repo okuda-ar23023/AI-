@@ -1,0 +1,6 @@
+{
+  "name": "研究スケジュール管理",
+  "description": "大学院生・研究者向けの研究計画自動立案・日程再調整・学会出張詳細管理アプリ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
